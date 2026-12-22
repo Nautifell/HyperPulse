@@ -1,0 +1,2 @@
+-keep class com.custom.hyperpulse.hook.** { *; }
+-keep class com.custom.hyperpulse.ui.** { *; }
