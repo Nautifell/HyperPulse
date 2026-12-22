@@ -182,8 +182,8 @@ public final class MainHook implements IXposedHookLoadPackage {
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.MATCH_PARENT
         );
-        parent.addView(view, lp);
-        view.setElevation(1f);
+        parent.addView(view, 0, lp);
+        view.setElevation(0f);
         ATTACHED_VIEWS.put(parent, view);
         log("attached to " + parent.getClass().getSimpleName());
     }
