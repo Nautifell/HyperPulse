@@ -16,6 +16,9 @@
         <meta-data
             android:name="xposeddescription"
             android:value="Lockscreen and Fullscreen AOD audio visualizer for HyperOS" />
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposed_scope" />
 
         <activity
             android:name=".ui.MainActivity"
@@ -23,6 +26,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
             </intent-filter>
         </activity>
     </application>
